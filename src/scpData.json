@@ -1,0 +1,94 @@
+[
+
+  {
+
+    "id": 2,
+
+    "title": "SCP-002",
+
+    "type": "Euclid",
+
+    "img": "/scp002.jpg",
+
+    "info": "SCP-002 is a large, fleshy, tumor-like mass with a hollow interior resembling a furnished apartment. The interior contains furniture made from organic human materials such as bone, hair, and tissue. Individuals entering SCP-002 are often assimilated into the structure and transformed into furniture.",
+
+    "containment": "SCP-002 must remain connected to a stable power supply at all times. In case of power failure, the area must be evacuated and emergency barriers activated. Only Level 3 personnel or higher are allowed access. All personnel must work in pairs and maintain physical contact to avoid disorientation effects.",
+
+    "reference": "SCP-002 has been responsible for multiple disappearances and is considered highly dangerous when interacted with directly."
+
+  },
+
+  {
+
+    "id": 3,
+
+    "title": "SCP-003",
+
+    "type": "Euclid",
+
+    "img": "/scp003.jpg",
+
+    "info": "SCP-003 consists of two components: SCP-003-1, a biological structure resembling a circuit board made of organic materials, and SCP-003-2, a stone tablet with glowing runes. SCP-003-1 exhibits growth behavior and can convert surrounding materials into its own structure under certain conditions.",
+
+    "containment": "SCP-003 must be kept at a temperature above 35°C at all times, ideally above 100°C. No living organisms should come into direct contact with SCP-003. The containment area must be monitored continuously, and any change in rune activity must be reported immediately.",
+
+    "reference": "SCP-003 has potential links to large-scale anomalous events and requires strict environmental control."
+
+  },
+
+  {
+
+    "id": 4,
+
+    "title": "SCP-004",
+
+    "type": "Euclid",
+
+    "img": "/scp004.jpg",
+
+    "info": "SCP-004 consists of a wooden door (SCP-004-1) and twelve keys (SCP-004-2 to SCP-004-13). Most keys cause individuals passing through the door to be violently disintegrated or lost in unknown dimensions. Only specific keys allow safe passage.",
+
+    "containment": "All keys must be securely stored and only handled by authorized Level 4 personnel. The door must remain locked at all times. Testing is restricted due to high risk. Unauthorized access is strictly prohibited.",
+
+    "reference": "SCP-004 has caused multiple casualties and demonstrates extreme space-time anomalies."
+
+  },
+
+  {
+
+    "id": 5,
+
+    "title": "SCP-005",
+
+    "type": "Safe",
+
+    "img": "/scp005.jpg",
+
+    "info": "SCP-005 is an ornate key capable of opening any lock, including mechanical, electronic, or digital locking systems. The key functions regardless of the lock's design or complexity.",
+
+    "containment": "SCP-005 must be stored in a secure containment locker. Access requires Level 4 authorization. The object must not be used for personal purposes or outside of approved testing.",
+
+    "reference": "SCP-005 is considered safe but requires controlled access due to its powerful unlocking ability."
+
+  },
+
+  {
+
+    "id": 6,
+
+    "title": "SCP-006",
+
+    "type": "Safe",
+
+    "img": "/scp006.jpg",
+
+    "info": "SCP-006 is a small natural spring containing water with powerful regenerative properties. Exposure to the liquid results in accelerated healing, increased lifespan, and enhanced biological functions.",
+
+    "containment": "SCP-006 must be secured in a restricted area disguised as a chemical facility. Personnel must wear protective suits when handling the liquid. Access is limited to high-level authorization only.",
+
+    "reference": "Due to its extreme biological effects, SCP-006 is considered highly valuable and must remain secret."
+
+  }
+
+]
+ 
